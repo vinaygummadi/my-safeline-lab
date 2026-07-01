@@ -1,0 +1,23 @@
+services:
+  db:
+    image: mariadb:10.5
+    environment:
+      MYSQL_ROOT_PASSWORD: owasp
+      MYSQL_DATABASE: dvwa
+      MYSQL_USER: dvwa
+      MYSQL_PASSWORD: p@ssw0rd
+    restart: always
+
+  dvwa:
+    image: vulnerables/web-dvwa
+    ports:
+      - "8080:80"
+    environment:
+      - DBMS=MySQL
+      - DB_SERVER=db
+      - DB_USER=dvwa
+      - DB_PASSWORD=p@ssw0rd
+      - DB_DB=dvwa
+    restart: always
+    depends_on:
+      - db
