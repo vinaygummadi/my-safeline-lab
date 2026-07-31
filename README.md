@@ -1,5 +1,5 @@
 
-** Project Overview**
+**Project Overview**
 
 
 
@@ -31,7 +31,7 @@
 
 
 
-**### Why Preventing SQL Injection Is Important**
+**Why Preventing SQL Injection Is Important**
 
 
 
@@ -69,8 +69,3 @@
 
 **Before enabling SafeLine WAF, the payload 1' OR '1'='1 successfully returns database records. After enabling SafeLine, the same request is blocked and recorded in the WAF logs, proving that the protection mechanism is working as intended.**
 
-
-
-=======
-# my-safeline-lab
->>>>>>> afb8e1d853c20f0e4a353e5db04088e488222e85
