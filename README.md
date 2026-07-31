@@ -1,7 +1,5 @@
-<<<<<<< HEAD
 
-
-**### Project Overview**
+** Project Overview**
 
 
 
@@ -61,7 +59,7 @@
 
 
 
-**### Key Outcome**
+**Key Outcome**
 
 
 
